@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petal &amp; Stem — Flowers cut this morning</title>
+<meta name="description" content="Hand-tied bouquets, garden roses and potted plants, delivered same-day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Work+Sans:wght@300;400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo">
+      <span class="nav__logo-mark">✿</span>
+      <span class="nav__logo-text">Petal <em>&amp;</em> Stem</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist" title="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C0.3 8 2 4 6 4c2.2 0 3.8 1.3 6 4 2.2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7C19.5 16.4 12 21 12 21z"/></svg>
+        <span class="badge" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Cart" title="Cart">
+        <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.8h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-drop" id="searchDrop">
+    <div class="search-drop__inner">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search peonies, roses, birthday bouquets…">
+      <button class="icon-btn" id="searchClose">✕</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__petals" id="heroPetals" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__copy" data-reveal>
+      <span class="tag-script">est. this morning, no. 118</span>
+      <h1 class="hero__title">Flowers, cut<br>this morning.</h1>
+      <p class="hero__sub">Hand-tied by our florists at dawn and on your doorstep by noon. Small batch bouquets, garden roses and living plants — no wilted stock, ever.</p>
+      <div class="hero__cta">
+        <a href="#shop" class="btn btn--primary" data-ripple>Shop the bloom</a>
+        <a href="#story" class="btn btn--ghost">Same-day delivery ↗</a>
+      </div>
+      <div class="hero__stats">
+        <div><strong>4.9★</strong><span>2,300+ notes</span></div>
+        <div><strong>60+</strong><span>varieties this week</span></div>
+        <div><strong>Same-day</strong><span>order before 2pm</span></div>
+      </div>
+    </div>
+    <div class="hero__art" data-reveal>
+      <div class="hero__blob"></div>
+      <img class="hero__photo" src="images/hero.jpg" alt="This week's featured bouquet"
+           onerror="this.style.display='none'">
+      <div class="hero__bouquet" id="heroBouquet">
+        <span class="hb hb--1">🌷</span>
+        <span class="hb hb--2">🌸</span>
+        <span class="hb hb--3">🌼</span>
+        <span class="hb hb--4">🌹</span>
+        <span class="hb hb--5">🪻</span>
+        <span class="hb hb--6">🌿</span>
+      </div>
+      <div class="hero__card">
+        <span class="hero__card-tag">fresh today</span>
+        <strong>The Sunday Jar</strong>
+        <span>ranunculus · anemone · eucalyptus</span>
+      </div>
+    </div>
+  </div>
+  <a href="#ticker" class="scroll-cue" aria-hidden="true"><span></span></a>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" id="ticker">
+  <div class="ticker__track">
+    <span>🌿 FREE DELIVERY OVER $50</span><span>·</span>
+    <span>SAME-DAY DELIVERY BEFORE 2PM</span><span>·</span>
+    <span>HAND-TIED, NEVER BOXED</span><span>·</span>
+    <span>GROWN WITHIN 40 MILES</span><span>·</span>
+    <span>🌿 FREE DELIVERY OVER $50</span><span>·</span>
+    <span>SAME-DAY DELIVERY BEFORE 2PM</span><span>·</span>
+    <span>HAND-TIED, NEVER BOXED</span><span>·</span>
+    <span>GROWN WITHIN 40 MILES</span><span>·</span>
+  </div>
+</div>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories" id="occasions">
+  <div class="section-head" data-reveal>
+    <span class="tag-script">pick a path</span>
+    <h2>What are we gathering today?</h2>
+  </div>
+  <div class="cat-grid" id="catGrid" data-reveal>
+    <button class="cat-card cat-card--1" data-filter="Bouquets">
+      <span class="cat-emoji">💐</span>
+      <strong>Bouquets</strong>
+      <span>hand-tied &amp; wrapped</span>
+    </button>
+    <button class="cat-card cat-card--2" data-filter="Roses">
+      <span class="cat-emoji">🌹</span>
+      <strong>Roses &amp; Stems</strong>
+      <span>by the dozen</span>
+    </button>
+    <button class="cat-card cat-card--3" data-filter="Plants">
+      <span class="cat-emoji">🪴</span>
+      <strong>Potted Plants</strong>
+      <span>living &amp; low-fuss</span>
+    </button>
+    <button class="cat-card cat-card--4" data-filter="Occasions">
+      <span class="cat-emoji">🎁</span>
+      <strong>Occasions</strong>
+      <span>birthdays, sorries, sympathies</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ STORY / FEATURE SPLIT ============ -->
+<section class="story" id="story">
+  <div class="story__art" data-reveal>
+    <div class="story__blob"></div>
+    <img class="story__photo" src="images/hero1.jpg" alt="Our growers' field at sunrise"
+         onerror="this.style.display='none'">
+    <span class="story__emoji">🌾</span>
+  </div>
+  <div class="story__copy" data-reveal>
+    <span class="tag-script">from field to jar</span>
+    <h2>We cut what's actually good this week — not what's in a catalog.</h2>
+    <p>Every morning our florists walk the growers' rows before sunrise and buy only what's opened well. That means the bouquet you get Tuesday won't look quite like the one from Friday — and we think that's the whole point of real flowers.</p>
+    <ul class="story__list">
+      <li><strong>40-mile radius.</strong> Almost everything is grown within a short drive of our studio.</li>
+      <li><strong>No floral foam.</strong> Ever. It's a landfill nightmare and your flowers don't need it.</li>
+      <li><strong>Compost-back program.</strong> Return your vase, we'll knock $3 off your next order.</li>
+    </ul>
+    <a href="#shop" class="btn btn--outline">See this week's stems</a>
+  </div>
+</section>
+
+<!-- ============ SHOP ============ -->
+<section class="shop" id="shop">
+  <div class="section-head" data-reveal>
+    <span class="tag-script">the full spread</span>
+    <h2>Shop today's bloom</h2>
+  </div>
+
+  <div class="shop__controls" data-reveal>
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab is-active" data-filter="All">All</button>
+      <button class="filter-tab" data-filter="Bouquets">Bouquets</button>
+      <button class="filter-tab" data-filter="Roses">Roses</button>
+      <button class="filter-tab" data-filter="Plants">Plants</button>
+      <button class="filter-tab" data-filter="Occasions">Occasions</button>
+    </div>
+    <label class="sort-select">
+      Sort
+      <select id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="shop__empty" id="shopEmpty" hidden>No stems match that search — try “rose” or “plant”.</p>
+  <div class="product-grid" id="productGrid" data-reveal></div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="notes">
+  <div class="section-head" data-reveal>
+    <span class="tag-script">left on the porch</span>
+    <h2>Notes from the neighborhood</h2>
+  </div>
+  <div class="notes__track" id="notesTrack" data-reveal>
+    <article class="note">
+      <div class="note__stars">★★★★★</div>
+      <p>"Ordered at 11am for my mom's birthday and it was on her step by 1. The ranunculus were still tight buds — opened beautifully over three days."</p>
+      <strong>— Maribel O.</strong>
+    </article>
+    <article class="note note--pink">
+      <div class="note__stars">★★★★★</div>
+      <p>"Finally a flower delivery that doesn't look like it came out of a grocery store cooler. The Sunday Jar is now a monthly standing order."</p>
+      <strong>— Devon K.</strong>
+    </article>
+    <article class="note">
+      <div class="note__stars">★★★★★</div>
+      <p>"Sent the sympathy urn plant to my aunt — she said it's the first plant delivery that actually arrived alive and happy. Repotting it now."</p>
+      <strong>— Priya S.</strong>
+    </article>
+    <article class="note note--pink">
+      <div class="note__stars">★★★★★</div>
+      <p>"The compost-back program is such a nice touch. Feels like a neighborhood shop even though I order through the site."</p>
+      <strong>— Tomás R.</strong>
+    </article>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="seed">
+  <div class="seed__card" data-reveal>
+    <div class="seed__perf" aria-hidden="true"></div>
+    <div class="seed__inner">
+      <span class="tag-script">plant this in your inbox</span>
+      <h2>What's blooming, weekly.</h2>
+      <p>One short email each Friday — what's in season, one care tip, and a small discount code. No spam, we promise, we're too busy with the flowers.</p>
+      <form class="seed__form" id="newsletterForm">
+        <input type="email" placeholder="you@example.com" required id="newsletterEmail">
+        <button class="btn btn--primary" type="submit" data-ripple>Subscribe</button>
+      </form>
+    </div>
+    <div class="seed__perf seed__perf--right" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact__copy" data-reveal>
+    <span class="tag-script">say hello</span>
+    <h2>Questions before you order?</h2>
+    <p>We usually reply within a day. For same-day delivery questions, call the studio directly.</p>
+    <ul class="contact__list">
+      <li>📍 118 Blossom Lane, Riverbend</li>
+      <li>☎️ (555) 019-4420</li>
+      <li>✉️ hello@petalandstem.example</li>
+      <li>🕗 Tue–Sun, 8am – 4pm</li>
+    </ul>
+  </div>
+  <form class="contact__form" id="contactForm" data-reveal>
+    <label>Name<input type="text" required placeholder="Your name" id="contactName"></label>
+    <label>Email<input type="email" required placeholder="you@example.com" id="contactEmail"></label>
+    <label>Message<textarea required placeholder="How can we help?" rows="4" id="contactMessage"></textarea></label>
+    <button class="btn btn--primary" type="submit" data-ripple>Send message</button>
+  </form>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <svg class="footer__edge" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,20 Q50,0 100,20 T200,20 T300,20 T400,20 T500,20 T600,20 T700,20 T800,20 T900,20 T1000,20 T1100,20 T1200,20 V40 H0 Z"/>
+  </svg>
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="nav__logo nav__logo--footer">
+        <span class="nav__logo-mark">✿</span>
+        <span class="nav__logo-text">Petal <em>&amp;</em> Stem</span>
+      </a>
+      <p>Small-batch flowers, cut at dawn, delivered by noon.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Pinterest">📌</a>
+        <a href="#" aria-label="Facebook">f</a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <strong>Shop</strong>
+      <a href="#shop" data-filter-link="Bouquets">Bouquets</a>
+      <a href="#shop" data-filter-link="Roses">Roses &amp; Stems</a>
+      <a href="#shop" data-filter-link="Plants">Potted Plants</a>
+      <a href="#shop" data-filter-link="Occasions">Occasions</a>
+    </div>
+    <div class="footer__col">
+      <strong>Help</strong>
+      <a href="#contact">Delivery info</a>
+      <a href="#contact">Care guides</a>
+      <a href="#contact">Returns</a>
+      <a href="#contact">Track an order</a>
+    </div>
+    <div class="footer__col">
+      <strong>Studio</strong>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+      <a href="#" >Wholesale</a>
+      <a href="#">Careers</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="year"></span> Petal &amp; Stem. All flowers, no floral foam.</span>
+    <span>Made with 🌿 for people who like real things.</span>
+  </div>
+</footer>
+
+<!-- ============ QUICK VIEW MODAL ============ -->
+<div class="modal-overlay" id="quickViewOverlay">
+  <div class="modal quick-view" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <button class="modal__close" id="quickViewClose" aria-label="Close">✕</button>
+    <div class="quick-view__art">
+      <div class="quick-view__blob" id="qvBlob"></div>
+      <img class="quick-view__photo" id="qvPhoto" src="" alt="" onerror="this.style.display='none'">
+      <span class="quick-view__emoji" id="qvEmoji">💐</span>
+    </div>
+    <div class="quick-view__body">
+      <span class="tag-script" id="qvCategory">bouquet</span>
+      <h3 id="qvTitle">Product name</h3>
+      <p class="quick-view__price" id="qvPrice">$0</p>
+      <p class="quick-view__desc" id="qvDesc">Description goes here.</p>
+      <div class="quick-view__row">
+        <div class="qty-stepper">
+          <button id="qvMinus" aria-label="Decrease quantity">−</button>
+          <span id="qvQty">1</span>
+          <button id="qvPlus" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn btn--primary" id="qvAdd" data-ripple>Add to cart — <span id="qvTotal">$0</span></button>
+      </div>
+      <button class="quick-view__wish" id="qvWish">♡ Save to wishlist</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="drawer-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-drawer__head">
+    <h3>Your basket</h3>
+    <button class="modal__close" id="cartClose" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-progress" id="cartProgress">
+    <p id="cartProgressText">Add <strong>$50.00</strong> more for free delivery</p>
+    <div class="cart-progress__bar"><div id="cartProgressFill"></div></div>
+  </div>
+
+  <div class="cart-drawer__items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">
+      <span>🌱</span>
+      <p>Your basket is empty.</p>
+      <a href="#shop" class="btn btn--outline" id="cartEmptyShop">Start gathering stems</a>
+    </div>
+  </div>
+
+  <div class="cart-drawer__foot" id="cartFoot" hidden>
+    <div class="cart-drawer__row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+    <div class="cart-drawer__row"><span>Delivery</span><span id="cartDelivery">$6.00</span></div>
+    <div class="cart-drawer__row cart-drawer__row--total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="btn btn--primary btn--block" id="checkoutBtn" data-ripple>Checkout</button>
+  </div>
+</aside>
+
+<!-- ============ CHECKOUT MODAL ============ -->
+<div class="modal-overlay" id="checkoutOverlay">
+  <div class="modal checkout" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="modal__close" id="checkoutClose" aria-label="Close">✕</button>
+
+    <div class="checkout__steps" id="checkoutSteps">
+      <span class="is-active" data-step="1">1. Delivery</span>
+      <span data-step="2">2. Payment</span>
+      <span data-step="3">3. Done</span>
+    </div>
+
+    <!-- Step 1 -->
+    <form class="checkout__panel is-active" id="stepDelivery" data-step="1">
+      <h3 id="checkoutTitle">Where's this headed?</h3>
+      <div class="form-grid">
+        <label>Full name<input type="text" required placeholder="Jordan Ruiz"></label>
+        <label>Phone<input type="tel" required placeholder="(555) 019-4420"></label>
+        <label class="span-2">Delivery address<input type="text" required placeholder="118 Blossom Lane"></label>
+        <label>City<input type="text" required placeholder="Riverbend"></label>
+        <label>ZIP<input type="text" required placeholder="94110"></label>
+        <label>Delivery date<input type="date" required id="deliveryDate"></label>
+        <label>Time window
+          <select required>
+            <option value="">Choose a window</option>
+            <option>9am – 12pm</option>
+            <option>12pm – 3pm</option>
+            <option>3pm – 6pm</option>
+          </select>
+        </label>
+        <label class="span-2">Card message (optional)<textarea rows="2" placeholder="Happy birthday! Love, ..."></textarea></label>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit" data-ripple>Continue to payment</button>
+    </form>
+
+    <!-- Step 2 -->
+    <form class="checkout__panel" id="stepPayment" data-step="2">
+      <h3>How would you like to pay?</h3>
+      <div class="form-grid">
+        <label class="span-2">Name on card<input type="text" required placeholder="Jordan Ruiz"></label>
+        <label class="span-2">Card number<input type="text" required placeholder="4242 4242 4242 4242" maxlength="19" id="cardNumber"></label>
+        <label>Expiry<input type="text" required placeholder="MM/YY" maxlength="5" id="cardExpiry"></label>
+        <label>CVC<input type="text" required placeholder="123" maxlength="4"></label>
+      </div>
+      <div class="checkout__summary" id="checkoutSummary"></div>
+      <div class="checkout__row">
+        <button class="btn btn--outline" type="button" id="backToDelivery">Back</button>
+        <button class="btn btn--primary" type="submit" data-ripple>Place order — <span id="payTotal">$0.00</span></button>
+      </div>
+    </form>
+
+    <!-- Step 3 -->
+    <div class="checkout__panel checkout__confirm" id="stepConfirm" data-step="3">
+      <div class="confirm-bloom">🌸</div>
+      <h3>Your order is on its way to bloom.</h3>
+      <p>Order <strong id="orderNumber">#PS-0000</strong> confirmed. We'll text you when it leaves the studio.</p>
+      <button class="btn btn--primary" id="closeConfirm" data-ripple>Continue shopping</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WISHLIST DRAWER ============ -->
+<div class="drawer-overlay" id="wishOverlay"></div>
+<aside class="cart-drawer wish-drawer" id="wishDrawer" aria-label="Wishlist">
+  <div class="cart-drawer__head">
+    <h3>Saved stems</h3>
+    <button class="modal__close" id="wishClose" aria-label="Close wishlist">✕</button>
+  </div>
+  <div class="cart-drawer__items" id="wishItems">
+    <div class="cart-empty" id="wishEmpty">
+      <span>♡</span>
+      <p>Nothing saved yet.</p>
+    </div>
+  </div>
+</aside>
+
+<!-- ============ TOASTS ============ -->
+<div class="toast-stack" id="toastStack"></div>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#shop">Shop</a>
+  <a href="#story">Our Story</a>
+  <a href="#occasions">Occasions</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
